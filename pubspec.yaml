@@ -1,0 +1,48 @@
+name: astro_wiki
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  audioplayers: ^6.5.1
+  path_provider: ^2.0.15
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.14.4"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/backgrounds/chapters/
+    - assets/images/backgrounds/login/
+    - assets/images/backgrounds/
+    - assets/images/avatars/
+    - assets/images/charapters/
+    - assets/images/achievements/
+    - assets/images/achievements/astronomers/
+    - assets/images/achievements/comets/
+    - assets/images/achievements/extreme_astrophysical_structures/
+    - assets/images/achievements/galaxies/
+    - assets/images/achievements/missions/
+    - assets/images/achievements/moons/
+    - assets/images/achievements/planets/
+    - assets/images/achievements/stars/
+    - assets/icon/
+    - assets/audios/
+
+flutter_icons:
+  image_path: "assets/icon/logo.png"
+  android: true 
+  ios: true
